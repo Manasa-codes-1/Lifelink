@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "LifeLink",
+    "slug": "lifelink",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "package": "com.lifelink.app"
+    },
+
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "LifeLink uses your location to find nearby donors and recipients."
+      }
+    },
+
+    "plugins": [
+      "expo-location"
+    ]
+  }
+}
